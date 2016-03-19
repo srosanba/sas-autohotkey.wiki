@@ -10,7 +10,7 @@ Download AHK at [autohotkey.com](https://autohotkey.com/) using the Download lin
 
 # Creating Your First .ahk File
 
-To create your first .ahk file simply right-click anywhere on the Windows desktop and select New -> AutoHotKey Script. Open the resulting .ahk file using any ole text editor. You will see that 4 lines worth of options have been pre-specified. Keep these as they are.
+To create your first .ahk file simply right-click anywhere on the Windows desktop and select **New** -> **AutoHotKey Script**. Open the resulting .ahk file using any ole text editor. You will see that 4 lines worth of options have been pre-specified. Keep these as they are.
 
 # Creating Your First Hotstring
 
@@ -68,4 +68,4 @@ This option only allows Hotstrings to resolve if the first post-Hotstring keystr
 
 # Add to Startup
 
-In order to avoid having to manually launch your AHK script each time you reboot your computer, add a copy of the .AHK file to your startup folder. In Windows 7 the startup folder is `C:\Users\<user name>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
+In order to avoid having to manually launch your AHK script each time you reboot your computer, add a shortcut for the .ahk file to your startup folder. In Windows 7 the startup folder is `C:\Users\<user name>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`.
