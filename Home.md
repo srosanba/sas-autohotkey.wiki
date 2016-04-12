@@ -10,7 +10,7 @@ Download AHK at [autohotkey.com](https://autohotkey.com/) using the Download lin
 
 # Creating Your First .ahk File
 
-To create your first .ahk file simply right-click anywhere on the Windows desktop and select **New** -> **AutoHotKey Script**. Open the resulting .ahk file using any ole text editor. You will see that 4 lines worth of options have been pre-specified. Keep these as they are.
+To create your first .ahk file simply right-click anywhere on the Windows desktop and select **New** -> **AutoHotKey Script**. Open the resulting .ahk file using any ole text editor. You will see that several lines worth of options and comments have been pre-specified. Keep these as they are.
 
 # Creating Your First Hotstring
 
