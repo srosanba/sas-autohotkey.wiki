@@ -1,4 +1,4 @@
-If you are a Windows user and like switching back and forth between left- and right-handed setups, here's a trick for you. Following these setup instructions will let you switch the primary button with a simple press of `Windows+a`.
+If you are a Windows user and like switching back and forth between left- and right-handed setups, here's a trick for you. Following these setup instructions will let you switch the primary mouse button with a simple press of `Windows+a`.
 
 Begin by creating a shortcut that opens the mouse controls. 
 - In a convenient folder, right-click and select New -> Shortcut. 
